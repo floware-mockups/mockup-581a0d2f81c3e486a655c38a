@@ -1,0 +1,249 @@
+{
+  "title": "Catalogo dei corsi di formazione",
+  "description": "Consulta i corsi interni, verifica date e disponibilità e registra nuove proposte formative.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "corsi-disponibili",
+      "title": "Corsi disponibili",
+      "description": "Catalogo dei corsi con docente, calendario e posti ancora disponibili.",
+      "metrics": [
+        {
+          "label": "Corsi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "53"
+        },
+        {
+          "label": "Corsi con posti esauriti",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Comunicazione",
+          "Lumo Riva",
+          "12/06/2026",
+          "8"
+        ],
+        [
+          "Dati con cura",
+          "Competenze digitali",
+          "Vela Neri",
+          "13/06/2026",
+          "6"
+        ],
+        [
+          "Progetti in pratica",
+          "Organizzazione",
+          "Nubi Serra",
+          "15/06/2026",
+          "10"
+        ],
+        [
+          "Accoglienza attenta",
+          "Servizi",
+          "Lumo Riva",
+          "16/06/2026",
+          "4"
+        ],
+        [
+          "Fogli di calcolo essenziali",
+          "Competenze digitali",
+          "Timo Vale",
+          "18/06/2026",
+          "12"
+        ],
+        [
+          "Riunioni efficaci",
+          "Comunicazione",
+          "Vela Neri",
+          "19/06/2026",
+          "7"
+        ],
+        [
+          "Archivi ordinati",
+          "Organizzazione",
+          "Nubi Serra",
+          "22/06/2026",
+          "6"
+        ],
+        [
+          "Gestire le priorità",
+          "Benessere organizzativo",
+          "Timo Vale",
+          "23/06/2026",
+          "0"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "iscrizioni-ai-corsi",
+      "title": "Iscrizioni ai corsi",
+      "description": "Elenco delle iscrizioni ricevute, raggruppate per corso e stato di conferma.",
+      "metrics": [
+        {
+          "label": "Iscrizioni ricevute",
+          "value": "8"
+        },
+        {
+          "label": "Confermate",
+          "value": "5"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Corso",
+        "Partecipante",
+        "Data iscrizione",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Lumo Doria",
+          "04/06/2026",
+          "Confermata"
+        ],
+        [
+          "Dati con cura",
+          "Vela Sori",
+          "04/06/2026",
+          "In attesa"
+        ],
+        [
+          "Progetti in pratica",
+          "Nubi Elvi",
+          "05/06/2026",
+          "Confermata"
+        ],
+        [
+          "Accoglienza attenta",
+          "Timo Lari",
+          "05/06/2026",
+          "Confermata"
+        ],
+        [
+          "Fogli di calcolo essenziali",
+          "Lumo Pavi",
+          "06/06/2026",
+          "Confermata"
+        ],
+        [
+          "Riunioni efficaci",
+          "Vela Dori",
+          "06/06/2026",
+          "In attesa"
+        ],
+        [
+          "Archivi ordinati",
+          "Nubi Savi",
+          "07/06/2026",
+          "Confermata"
+        ],
+        [
+          "Scrittura chiara",
+          "Timo Nori",
+          "07/06/2026",
+          "Da verificare"
+        ]
+      ],
+      "form": [
+        "Corso",
+        "Partecipante",
+        "Data iscrizione",
+        "Stato"
+      ]
+    },
+    {
+      "id": "docenti",
+      "title": "Docenti e competenze",
+      "description": "Elenco dei docenti interni e dei corsi che possono condurre.",
+      "metrics": [
+        {
+          "label": "Docenti attivi",
+          "value": "6"
+        },
+        {
+          "label": "Aree formative",
+          "value": "5"
+        },
+        {
+          "label": "Corsi assegnati",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Docente",
+        "Area di competenza",
+        "Corsi assegnati",
+        "Disponibilità"
+      ],
+      "rows": [
+        [
+          "Lumo Riva",
+          "Comunicazione",
+          "2",
+          "Confermata"
+        ],
+        [
+          "Vela Neri",
+          "Competenze digitali",
+          "2",
+          "Confermata"
+        ],
+        [
+          "Nubi Serra",
+          "Organizzazione",
+          "2",
+          "Confermata"
+        ],
+        [
+          "Timo Vale",
+          "Benessere organizzativo",
+          "1",
+          "Da definire"
+        ],
+        [
+          "Lilo Pavi",
+          "Servizi",
+          "1",
+          "Confermata"
+        ],
+        [
+          "Miri Savi",
+          "Comunicazione",
+          "0",
+          "Da definire"
+        ]
+      ],
+      "form": [
+        "Docente",
+        "Area di competenza",
+        "Corsi assegnati",
+        "Disponibilità"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
